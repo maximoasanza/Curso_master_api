@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\wwwroot\\ImagenesPeliculas\\012b28975-4f6e-4445-8ccc-059140a5b512.png",
+      "PackagePath": "staticwebassets\\ImagenesPeliculas\\012b28975-4f6e-4445-8ccc-059140a5b512.png"
+    },
+    {
+      "Id": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\wwwroot\\ImagenesPeliculas\\07e4d4eaf-e4bf-4bbc-9877-4fe1f6c3b7a2.png",
+      "PackagePath": "staticwebassets\\ImagenesPeliculas\\07e4d4eaf-e4bf-4bbc-9877-4fe1f6c3b7a2.png"
+    },
+    {
+      "Id": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\wwwroot\\ImagenesPeliculas\\09edfdfe6-a3ed-4b88-92af-b598fe427354.png",
+      "PackagePath": "staticwebassets\\ImagenesPeliculas\\09edfdfe6-a3ed-4b88-92af-b598fe427354.png"
+    },
+    {
+      "Id": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\wwwroot\\ImagenesPeliculas\\0e8af53d6-6a22-4fb7-b8a4-d375d89db6ee.png",
+      "PackagePath": "staticwebassets\\ImagenesPeliculas\\0e8af53d6-6a22-4fb7-b8a4-d375d89db6ee.png"
+    },
+    {
+      "Id": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\wwwroot\\ImagenesPeliculas\\0f4777cee-9a9c-4517-96b3-906b95a5a80b.png",
+      "PackagePath": "staticwebassets\\ImagenesPeliculas\\0f4777cee-9a9c-4517-96b3-906b95a5a80b.png"
+    },
+    {
+      "Id": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\wwwroot\\ImagenesPeliculas\\1025642d9-5776-4603-83b0-c78856fefe54.png",
+      "PackagePath": "staticwebassets\\ImagenesPeliculas\\1025642d9-5776-4603-83b0-c78856fefe54.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ApiPeliculas.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ApiPeliculas.props",
+      "PackagePath": "build\\ApiPeliculas.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ApiPeliculas.props",
+      "PackagePath": "buildMultiTargeting\\ApiPeliculas.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ApiPeliculas.props",
+      "PackagePath": "buildTransitive\\ApiPeliculas.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\repository\\pelicularepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\repository\\pelicularepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|c:\\curso  de react\\backend\\practica 1\\apipeliculas\\apipeliculas\\controllers\\v1\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\controllers\\v1\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\repository\\irepository\\ipelicularepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\repository\\irepository\\ipelicularepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\models\\dtos\\actualizarpeliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\models\\dtos\\actualizarpeliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\repository\\categoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\repository\\categoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\models\\dtos\\usuariodatosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\models\\dtos\\usuariodatosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\models\\dtos\\usuariologindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\models\\dtos\\usuariologindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\models\\dtos\\peliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\models\\dtos\\peliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\models\\appusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\models\\appusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\data\\aplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\data\\aplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\migrations\\aplicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\migrations\\aplicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\apipeliculas\\controllers\\v2\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:apipeliculas\\controllers\\v2\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Migrations\\20260610190440_SoporteParaIdentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F10A3D4C-ED78-47DB-BE91-F0BC3D417866}|ApiPeliculas\\ApiPeliculas.csproj|solutionrelative:ApiPeliculas\\Migrations\\20260610190440_SoporteParaIdentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PeliculasController.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Controllers\\V1\\PeliculasController.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Controllers\\V1\\PeliculasController.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Controllers\\V1\\PeliculasController.cs",
+              "RelativeToolTip": "ApiPeliculas\\Controllers\\V1\\PeliculasController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAC0AAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:56:26.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PeliculaRepositorio.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Repository\\PeliculaRepositorio.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Repository\\PeliculaRepositorio.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Repository\\PeliculaRepositorio.cs",
+              "RelativeToolTip": "ApiPeliculas\\Repository\\PeliculaRepositorio.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAAwE4AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T16:19:25.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPeliculaRepositorio.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Repository\\IRepository\\IPeliculaRepositorio.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Repository\\IRepository\\IPeliculaRepositorio.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Repository\\IRepository\\IPeliculaRepositorio.cs",
+              "RelativeToolTip": "ApiPeliculas\\Repository\\IRepository\\IPeliculaRepositorio.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:58:25.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActualizarPeliculaDto.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\ActualizarPeliculaDto.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Models\\Dtos\\ActualizarPeliculaDto.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\ActualizarPeliculaDto.cs",
+              "RelativeToolTip": "ApiPeliculas\\Models\\Dtos\\ActualizarPeliculaDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:09:18.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriaRepositorio.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Repository\\CategoriaRepositorio.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Repository\\CategoriaRepositorio.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Repository\\CategoriaRepositorio.cs",
+              "RelativeToolTip": "ApiPeliculas\\Repository\\CategoriaRepositorio.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T16:19:24.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsuarioDatosDto.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\UsuarioDatosDto.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Models\\Dtos\\UsuarioDatosDto.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\UsuarioDatosDto.cs",
+              "RelativeToolTip": "ApiPeliculas\\Models\\Dtos\\UsuarioDatosDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T16:19:56.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Program.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Program.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Program.cs",
+              "RelativeToolTip": "ApiPeliculas\\Program.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAADEAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T16:20:03.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "ApiPeliculas\\Controllers\\UsuariosController.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAIwHoAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:29:25.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsuarioLoginDto.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\UsuarioLoginDto.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Models\\Dtos\\UsuarioLoginDto.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\UsuarioLoginDto.cs",
+              "RelativeToolTip": "ApiPeliculas\\Models\\Dtos\\UsuarioLoginDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:32:55.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PeliculaDto.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\PeliculaDto.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Models\\Dtos\\PeliculaDto.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Dtos\\PeliculaDto.cs",
+              "RelativeToolTip": "ApiPeliculas\\Models\\Dtos\\PeliculaDto.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwBUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:14:07.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppUsuario.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\AppUsuario.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Models\\AppUsuario.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\AppUsuario.cs",
+              "RelativeToolTip": "ApiPeliculas\\Models\\AppUsuario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T18:45:13.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Data\\AplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Data\\AplicationDbContext.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Data\\AplicationDbContext.cs",
+              "RelativeToolTip": "ApiPeliculas\\Data\\AplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T18:46:22.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Migrations\\AplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Migrations\\AplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Migrations\\AplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ApiPeliculas\\Migrations\\AplicationDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAEwBAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T18:46:07.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260610190440_SoporteParaIdentity.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Migrations\\20260610190440_SoporteParaIdentity.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Migrations\\20260610190440_SoporteParaIdentity.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Migrations\\20260610190440_SoporteParaIdentity.cs",
+              "RelativeToolTip": "ApiPeliculas\\Migrations\\20260610190440_SoporteParaIdentity.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T19:04:40.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Models\\Usuario.cs",
+              "RelativeToolTip": "ApiPeliculas\\Models\\Usuario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T14:59:55.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Controllers\\V2\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "ApiPeliculas\\Controllers\\V2\\CategoriasController.cs",
+              "ToolTip": "C:\\Curso  de React\\backend\\practica 1\\ApiPeliculas\\ApiPeliculas\\Controllers\\V2\\CategoriasController.cs",
+              "RelativeToolTip": "ApiPeliculas\\Controllers\\V2\\CategoriasController.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T15:33:21.479Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
